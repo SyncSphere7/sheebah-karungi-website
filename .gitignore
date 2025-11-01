@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Downloaded cache files
+hts-cache/
+hts-log.txt
+
+# Temporary files
+*.tmp
+*.bak
+*.zip
+*.tar.gz
+gh.tar.gz
+gh_*/
